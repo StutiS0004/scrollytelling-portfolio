@@ -27,7 +27,7 @@ export default function Contact() {
           </h2>
           <div className="h-[3px] w-32 bg-blue-500 mb-10"></div>
           <p className="text-zinc-400 text-xl md:text-2xl max-w-3xl mx-auto leading-relaxed">
-            Whether you have a question, an opportunity, or just want to say hi, I'm always open to discussing new projects, creative ideas or finding solutions.
+            Whether you have a question, an opportunity, or just want to say hi, I&apos;m always open to discussing new projects, creative ideas or finding solutions.
           </p>
         </motion.div>
 
