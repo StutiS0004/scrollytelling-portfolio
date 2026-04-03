@@ -16,7 +16,7 @@ export default function Contact() {
   return (
     <section id="contact" className="bg-zinc-950 py-32 px-8 relative border-t border-zinc-900 border-opacity-50">
       <div className="max-w-5xl mx-auto text-center">
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -31,7 +31,7 @@ export default function Contact() {
           </p>
         </motion.div>
 
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -62,7 +62,7 @@ export default function Contact() {
             <p className="text-zinc-400 text-lg">Kolkata, West Bengal, India</p>
           </div>
 
-          <a href="https://www.linkedin.com/in/stutisamanta-09401b28a" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center p-10 bg-zinc-900/50 border border-zinc-800 rounded-[2.5rem] hover:border-blue-500 hover:bg-blue-500/5 transition-all group">
+          <a href="https://www.linkedin.com/in/stuti-samanta-09401b28a/?skipRedirect=true" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center p-10 bg-zinc-900/50 border border-zinc-800 rounded-[2.5rem] hover:border-blue-500 hover:bg-blue-500/5 transition-all group">
             <div className="w-20 h-20 bg-black rounded-full flex items-center justify-center mb-8 group-hover:scale-110 transition-transform shadow-lg shadow-black/50">
               <Linkedin className="w-8 h-8 text-blue-400" />
             </div>
